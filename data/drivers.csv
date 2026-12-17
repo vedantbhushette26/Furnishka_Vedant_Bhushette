@@ -1,0 +1,16 @@
+driver_id,name,licence_class,hazmat_certified,depot,hours_driven_today,duty_status,rating
+DRV-001,Aarav Sharma,LMV,false,Delhi,1.5,on_duty,4.6
+DRV-002,Vikram Singh,HMV,true,Delhi,2.0,on_duty,4.9
+DRV-003,Rohan Verma,HMV,false,Delhi,7.5,on_duty,4.3
+DRV-004,Neha Gupta,LMV,false,Delhi,0.0,off_duty,4.7
+DRV-005,Kabir Patel,LMV,false,Mumbai,1.0,on_duty,4.5
+DRV-006,Siddharth Nair,HMV,true,Mumbai,0.5,on_duty,4.8
+DRV-007,Imran Khan,HMV,false,Mumbai,3.0,on_duty,4.2
+DRV-008,Ananya Rao,LMV,false,Bengaluru,2.0,on_duty,4.7
+DRV-009,Karthik Reddy,HMV,true,Bengaluru,1.0,on_duty,4.9
+DRV-010,Deepak Joshi,HMV,false,Bengaluru,4.5,on_duty,4.1
+DRV-011,Suresh Babu,LMV,false,Hyderabad,0.5,on_duty,4.4
+DRV-012,Farhan Ali,HMV,true,Hyderabad,1.5,on_duty,4.8
+DRV-BAD1,Ghost Driver,LMV,false,Pune,1.0,on_duty,4.0
+DRV-BAD2,Negative Hours,LMV,false,Delhi,-2.0,on_duty,4.5
+DRV-001,Duplicate Driver,LMV,false,Delhi,1.0,on_duty,4.0

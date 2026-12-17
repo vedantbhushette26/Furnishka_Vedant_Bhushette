@@ -1,0 +1,8 @@
+order_id,pickup_lat,pickup_lon,drop_lat,drop_lon,weight_kg,volume_m3,temp_controlled,hazmat,priority
+ORD-101,28.6304,77.2177,28.4595,77.0266,350,2.0,false,false,standard
+ORD-102,28.7041,77.1025,28.5355,77.3910,1800,8.0,true,false,express
+ORD-103,19.1136,72.8697,19.2183,72.9781,6000,25.0,false,true,express
+ORD-104,12.9352,77.6245,13.0358,77.5970,400,2.2,false,false,economy
+ORD-105,17.4401,78.3489,17.3616,78.4747,3000,14.0,true,true,standard
+ORD-106,26.9124,75.7873,26.8467,75.8056,500,2.5,false,false,standard
+ORD-BAD1,28.6304,77.2177,28.4595,77.0266,0,2.0,false,false,standard
